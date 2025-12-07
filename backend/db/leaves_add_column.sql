@@ -1,0 +1,2 @@
+ALTER TABLE leaves
+ADD COLUMN IF NOT EXISTS proctor_remark TEXT;
